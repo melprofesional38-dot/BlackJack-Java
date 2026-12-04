@@ -1,2 +1,2 @@
 # BlackJack-Java
-uego de BlackJack desarrollado en Java con interfaz gráfica Swing
+Juego de BlackJack desarrollado en Java con interfaz gráfica Swing
